@@ -1,5 +1,3 @@
-# Interfaces extendidas y conflictos de métodos
-
 ## Descripción
 Ejercicio de Java para practicar la herencia entre interfaces, la implementación de varias interfaces y la resolución de conflictos entre métodos `default`.
 
